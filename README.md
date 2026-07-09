@@ -1,4 +1,4 @@
-# 🌙 LunaFlow
+# LunaFlow :)
 
 > _"Your Personal Period & Wellness Companion"_
 
@@ -18,7 +18,7 @@
 
 ---
 
-# 🌸 Why LunaFlow?
+# Why LunaFlow?
 
 > _"Every cycle is different. Every feeling is real. Every woman deserves care."_
 
@@ -28,28 +28,28 @@ Menstrual health is more than just tracking dates—it's about understanding you
 
 Whether you're monitoring symptoms, recording your mood, or predicting your next period, LunaFlow empowers you to make informed decisions about your health—all while keeping your data secure and private.
 
-### ✨ Because your health deserves attention, not assumptions.
+### Because your health deserves attention, not assumptions.
 
 ---
 
-# 🌟 Features
+# Features
 
-## 🌙 Smart Period Tracker
+##  Smart Period Tracker
 
 - Predict upcoming periods with intelligent cycle tracking.
 - Log menstrual flow, cycle length, and irregularities.
 
-## ❤️ Symptom Tracker
+## Symptom Tracker
 
 - Record cramps, headaches, bloating, acne, fatigue, nausea, and more.
 - Identify recurring health patterns.
 
-## 😊 Mood & Emotion Journal
+## Mood & Emotion Journal
 
 - Track emotional well-being throughout your cycle.
 - Maintain daily notes and reflections.
 
-## 🌿 Personalized Wellness Tips
+## Personalized Wellness Tips
 
 - Receive self-care suggestions based on your current cycle phase.
 - Lifestyle, hydration, nutrition, and relaxation recommendations.
@@ -59,14 +59,14 @@ Whether you're monitoring symptoms, recording your mood, or predicting your next
 - Interactive dashboards to visualize cycle history.
 - Track trends and gain meaningful insights.
 
-## 🔒 Privacy First
+## Privacy First
 
 - Secure authentication with encrypted passwords.
 - Your health data remains protected and under your control.
 
 ---
 
-# 🚀 Installation
+# Installation
 
 ## Prerequisites
 
@@ -121,11 +121,11 @@ NODE_ENV=development
 VITE_OPENAI_API_KEY=your-api-key
 ```
 
-> **⚠️ Never commit your `.env` file to GitHub.**
+> ** Never commit your `.env` file to GitHub.**
 
 ---
 
-# ▶️ Running the Application
+#  Running the Application
 
 ## Start Backend
 
@@ -147,7 +147,7 @@ Application URLs
 
 ---
 
-# 🔐 Security
+# Security
 
 ## Development
 
@@ -168,32 +168,32 @@ Application URLs
 
 ---
 
-# 🛠 Tech Stack
+# Tech Stack
 
 ## Frontend
 
-- ⚛️ React 18
-- 🟦 TypeScript
-- ⚡ Vite
-- 🛣 React Router
-- 🐻 Zustand
-- 🎨 Framer Motion
-- 📊 Recharts
+- React 18
+- TypeScript
+- Vite
+- React Router
+- Zustand
+- Framer Motion
+- Recharts
 
 ## Backend
 
-- 🟢 Node.js
-- 🚀 Express.js
-- 🍃 MongoDB
-- 📦 Mongoose
-- 🔑 JWT Authentication
-- 🔐 bcryptjs
-- 🛡 Helmet
-- 🚦 express-rate-limit
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT Authentication
+- bcryptjs
+- Helmet
+- express-rate-limit
 
 ---
 
-# 📁 Project Structure
+# Project Structure
 
 ```text
 LunaFlow/
@@ -218,7 +218,7 @@ LunaFlow/
 
 ---
 
-# 🧪 Testing Checklist
+# Testing Checklist
 
 - ✅ User Registration
 - ✅ Login & Logout
@@ -233,7 +233,7 @@ LunaFlow/
 
 ---
 
-# 🤝 Contributing
+# Contributing
 
 Contributions are welcome!
 
@@ -261,13 +261,13 @@ git push origin feature/YourFeature
 
 ---
 
-# 📄 License
+# License
 
 This project is licensed under the **MIT License**.
 
 ---
 
-# 💜 Acknowledgements
+# Acknowledgements
 
 LunaFlow is built with the vision of making menstrual health tracking simple, accessible, and empowering.
 
@@ -276,5 +276,5 @@ A heartfelt thank you to everyone who contributes to improving women's health th
 ---
 
 <p align="center">
-Made with 🌙💜 for healthier, happier cycles.
+Made with 💜 for healthier, happier cycles.
 </p>
