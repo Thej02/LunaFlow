@@ -4,8 +4,6 @@
 
 ![Thumbnail](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeDVyNXQycWVwamZycGdyOXhnNWZ6bmxrdmdlMHhzNXZlMHVucGt1ayZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/wa0YVWljRtekMUfke6/giphy.gif)
 
----
-
 <!-- <p align="center">
   <a href="https://your-lunaflow.vercel.app" target="_blank">🚀 Live Demo</a> •
   <a href="#features">Features</a> •
