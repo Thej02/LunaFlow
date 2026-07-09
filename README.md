@@ -52,7 +52,7 @@ Whether you're monitoring symptoms, recording your mood, or predicting your next
 - Receive self-care suggestions based on your current cycle phase.
 - Lifestyle, hydration, nutrition, and relaxation recommendations.
 
-## 📊 Health Analytics
+## Health Analytics
 
 - Interactive dashboards to visualize cycle history.
 - Track trends and gain meaningful insights.
