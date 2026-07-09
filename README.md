@@ -6,19 +6,7 @@
 
 ---
 
-<p align="center">
-  <a href="https://github.com/Thej02/LunaFlow/stargazers">
-    <img src="https://img.shields.io/github/stars/yourusername/LunaFlow?style=social" />
-  </a>
-  <a href="https://github.com/yourusername/LunaFlow/watchers">
-    <img src="https://img.shields.io/github/watchers/yourusername/LunaFlow?style=social" />
-  </a>
-  <a href="https://github.com/yourusername/LunaFlow/network/members">
-    <img src="https://img.shields.io/github/forks/yourusername/LunaFlow?style=social" />
-  </a>
-</p>
-
-<p align="center">
+<!-- <p align="center">
   <a href="https://your-lunaflow.vercel.app" target="_blank">🚀 Live Demo</a> •
   <a href="#features">Features</a> •
   <a href="#installation">Installation</a> •
@@ -26,7 +14,7 @@
   <a href="#why-lunaflow">Why LunaFlow?</a> •
   <a href="#contributing">Contributing</a> •
   <a href="#license">License</a>
-</p>
+</p> -->
 
 ---
 
