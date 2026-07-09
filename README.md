@@ -1,248 +1,292 @@
-# 🌸 MyCycleCare
+# 🌙 LunaFlow
 
-> _"Women's Health & Wellness Tracker"_
+> _"Your Personal Period & Wellness Companion"_
 
 ![Thumbnail](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeDVyNXQycWVwamZycGdyOXhnNWZ6bmxrdmdlMHhzNXZlMHVucGt1ayZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/wa0YVWljRtekMUfke6/giphy.gif)
 
 ---
 
 <p align="center">
-  <a href="https://github.com/Jani-shiv/MyCycleCare/stargazers"><img src="https://img.shields.io/github/stars/Jani-shiv/MyCycleCare?style=social" /></a>
-  <a href="https://github.com/Jani-shiv/MyCycleCare/watchers"><img src="https://img.shields.io/github/watchers/Jani-shiv/MyCycleCare?style=social" /></a>
-  <a href="https://github.com/Jani-shiv/MyCycleCare/network/members"><img src="https://img.shields.io/github/forks/Jani-shiv/MyCycleCare?style=social" /></a>
+  <a href="https://github.com/Thej02/LunaFlow/stargazers">
+    <img src="https://img.shields.io/github/stars/yourusername/LunaFlow?style=social" />
+  </a>
+  <a href="https://github.com/yourusername/LunaFlow/watchers">
+    <img src="https://img.shields.io/github/watchers/yourusername/LunaFlow?style=social" />
+  </a>
+  <a href="https://github.com/yourusername/LunaFlow/network/members">
+    <img src="https://img.shields.io/github/forks/yourusername/LunaFlow?style=social" />
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://my-cycle-care.vercel.app" target="_blank">🚀 Live Demo</a> •
+  <a href="https://your-lunaflow.vercel.app" target="_blank">🚀 Live Demo</a> •
   <a href="#features">Features</a> •
   <a href="#installation">Installation</a> •
   <a href="#tech-stack">Tech Stack</a> •
-  <a href="#story">Emotional Story</a> •
+  <a href="#why-lunaflow">Why LunaFlow?</a> •
   <a href="#contributing">Contributing</a> •
   <a href="#license">License</a>
 </p>
 
 ---
 
-## 💌 The Story Behind _MyCycleCare_
+# 🌸 Why LunaFlow?
 
-> _"Some days just feel heavier than others…  
-> Your energy dips, your body aches, and emotions run high — but the world keeps moving like nothing's changed."_
+> _"Every cycle is different. Every feeling is real. Every woman deserves care."_
 
-That's the reality for so many women during their cycle. And sadly, it often goes unspoken.
+Menstrual health is more than just tracking dates—it's about understanding your body, recognizing patterns, and prioritizing your well-being.
 
-**MyCycleCare** was born out of the need to **feel understood**. It's not just a tracker — it's your personal wellness companion. From logging painful cramps to celebrating better days, we're here to remind you: **your feelings are valid, and your health matters.**
+**LunaFlow** is designed to be your trusted wellness companion, helping you stay connected with your menstrual cycle through intelligent tracking, health insights, and personalized self-care recommendations.
 
-With thoughtful features like mood journaling, symptom tracking, and personalized self-care tips, MyCycleCare empowers you to stay in tune with your body — gently, beautifully, and without judgment.
+Whether you're monitoring symptoms, recording your mood, or predicting your next period, LunaFlow empowers you to make informed decisions about your health—all while keeping your data secure and private.
 
-## Because every cycle tells a story. And **you deserve to be heard**. 🌸
-
-## 🌟 Features
-
-✨ **Menstrual Cycle Tracker**  
-⏳ Predict periods, log flow, pain, and more.
-
-📝 **Mood Journal**  
-Track emotions and mental health with visual logs.
-
-🌿 **Wellness Assistant**  
-Receive self-care tips and period-safe wellness advice.
-
-❤️ **Symptom Tracker**  
-Log cramps, nausea, bloating, acne, and fatigue.
-
-📊 **Analytics Dashboard**  
-Interactive graphs to uncover body patterns and rhythm.
-
-🛡️ **Private & Secure**  
-Your data, your control — privacy is our priority.
+### ✨ Because your health deserves attention, not assumptions.
 
 ---
 
-## 🚀 Installation & Setup
+# 🌟 Features
 
-### Prerequisites
+## 🌙 Smart Period Tracker
 
-- Node.js 18+ and npm
-- MongoDB (local or MongoDB Atlas)
+- Predict upcoming periods with intelligent cycle tracking.
+- Log menstrual flow, cycle length, and irregularities.
+
+## ❤️ Symptom Tracker
+
+- Record cramps, headaches, bloating, acne, fatigue, nausea, and more.
+- Identify recurring health patterns.
+
+## 😊 Mood & Emotion Journal
+
+- Track emotional well-being throughout your cycle.
+- Maintain daily notes and reflections.
+
+## 🌿 Personalized Wellness Tips
+
+- Receive self-care suggestions based on your current cycle phase.
+- Lifestyle, hydration, nutrition, and relaxation recommendations.
+
+## 📊 Health Analytics
+
+- Interactive dashboards to visualize cycle history.
+- Track trends and gain meaningful insights.
+
+## 🔒 Privacy First
+
+- Secure authentication with encrypted passwords.
+- Your health data remains protected and under your control.
+
+---
+
+# 🚀 Installation
+
+## Prerequisites
+
+- Node.js 18+
+- npm
+- MongoDB (Local or Atlas)
 - Git
 
-### Quick Start
+## Clone the Repository
 
 ```bash
-# 1. Clone the repository
-git clone https://github.com/Jani-shiv/MyCycleCare.git
-cd MyCycleCare
+git clone https://github.com/yourusername/LunaFlow.git
 
-# 2. Install frontend dependencies
-npm install --legacy-peer-deps
+cd LunaFlow
+```
 
-# 3. Install backend dependencies
+## Install Dependencies
+
+### Frontend
+
+```bash
+npm install
+```
+
+### Backend
+
+```bash
 cd server
 npm install
 cd ..
 ```
 
-### Environment Configuration
+---
 
-#### Backend Environment Variables
+# ⚙️ Environment Variables
 
-Create `server/.env` file with the following:
+## Backend (`server/.env`)
 
 ```env
-# REQUIRED: JWT Secret for authentication tokens
-JWT_SECRET=your-super-secret-jwt-key-change-this-in-production
+JWT_SECRET=your-super-secret-key
 
-# Database Connection (optional, uses in-memory if not provided)
-MONGO_URI=mongodb://localhost:27017/mycyclecare
+MONGO_URI=mongodb://localhost:27017/lunaflow
 
-# Server Configuration
 PORT=5000
+
 NODE_ENV=development
 ```
 
-> **⚠️ SECURITY WARNING:** Never commit `.env` files to version control. Use strong, unique JWT secrets in production.
-
-#### Frontend Environment Variables (Optional)
-
-Create `.env` in project root if using external APIs:
+## Frontend (`.env`)
 
 ```env
-# AI Services (Optional - for Wellness Assistant)
-VITE_OPENAI_API_KEY=your-openai-key
-VITE_ANTHROPIC_API_KEY=your-anthropic-key
+VITE_OPENAI_API_KEY=your-api-key
 ```
 
-### Running the Application
+> **⚠️ Never commit your `.env` file to GitHub.**
+
+---
+
+# ▶️ Running the Application
+
+## Start Backend
 
 ```bash
-# Terminal 1: Start backend server
 cd server
 node index.js
+```
 
-# Terminal 2: Start frontend development server
+## Start Frontend
+
+```bash
 npm run dev
 ```
 
-The application will be available at:
+Application URLs
 
 - **Frontend:** http://localhost:5173
-- **Backend API:** http://localhost:5000
+- **Backend:** http://localhost:5000
 
 ---
 
-## 🔒 Security Best Practices
+# 🔐 Security
 
-### For Development
+## Development
 
-✅ Use the provided `.env.example` as a template  
-✅ Never hardcode secrets in source code  
-✅ Use strong passwords (8+ chars, upper/lower/number)  
-✅ JWT tokens expire after 1 hour for security
+- Environment Variables
+- JWT Authentication
+- Password Hashing (bcrypt)
+- Input Validation
+- Protected Routes
 
-### For Production
+## Production
 
-🔐 Use environment-specific secrets  
-🔐 Enable HTTPS/TLS encryption  
-🔐 Set `NODE_ENV=production`  
-🔐 Use secure database connections  
-🔐 Monitor rate limiting (5 auth requests per 15 minutes)  
-🔐 Review Helmet.js security headers
-
----
-
-## 🛠️ Tech Stack
-
-### Frontend
-
-- **React 18** with TypeScript
-- **Vite** for blazing-fast development
-- **Zustand** for state management
-- **React Router** for navigation
-- **Framer Motion** for animations
-- **Recharts** for data visualization
-
-### Backend
-
-- **Node.js** with Express
-- **MongoDB** with Mongoose
-- **JWT** for authentication
-- **bcryptjs** for password hashing
-- **Helmet** for security headers
-- **express-rate-limit** for API protection
-
-### Security Features
-
-- 🔒 Helmet.js security headers
-- 🚦 Rate limiting (100 req/15min, 5 auth req/15min)
-- 🔑 JWT with 1-hour expiration
-- ✅ Input validation with express-validator
-- 🔐 Password requirements (8+ chars, upper/lower/number)
-- 📏 Request body size limits (10MB)
+- HTTPS
+- Secure JWT Secret
+- Helmet Security Headers
+- API Rate Limiting
+- MongoDB Atlas
+- Secure Environment Variables
 
 ---
 
-## 📁 Project Structure
+# 🛠 Tech Stack
 
+## Frontend
+
+- ⚛️ React 18
+- 🟦 TypeScript
+- ⚡ Vite
+- 🛣 React Router
+- 🐻 Zustand
+- 🎨 Framer Motion
+- 📊 Recharts
+
+## Backend
+
+- 🟢 Node.js
+- 🚀 Express.js
+- 🍃 MongoDB
+- 📦 Mongoose
+- 🔑 JWT Authentication
+- 🔐 bcryptjs
+- 🛡 Helmet
+- 🚦 express-rate-limit
+
+---
+
+# 📁 Project Structure
+
+```text
+LunaFlow/
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── services/
+│   ├── store/
+│   ├── utils/
+│   └── types/
+│
+├── server/
+│   ├── models/
+│   ├── routes/
+│   ├── middleware/
+│   └── index.js
+│
+├── package.json
+└── README.md
 ```
-MyCycleCare/
-├── src/                    # Frontend source code
-│   ├── components/         # Reusable components
-│   ├── pages/             # Page components
-│   ├── services/          # API services
-│   ├── store/             # Zustand state management
-│   ├── types/             # TypeScript interfaces
-│   └── utils/             # Utility functions
-├── server/                # Backend source code
-│   ├── models/            # MongoDB models
-│   ├── routes/            # API routes
-│   ├── middleware/        # Auth & validation
-│   └── index.js           # Server entry point
-└── package.json           # Dependencies
+
+---
+
+# 🧪 Testing Checklist
+
+- ✅ User Registration
+- ✅ Login & Logout
+- ✅ JWT Authentication
+- ✅ Period Tracking
+- ✅ Symptom Logging
+- ✅ Mood Journal
+- ✅ Dashboard Analytics
+- ✅ Profile Settings
+- ✅ Token Expiration
+- ✅ Responsive Design
+
+---
+
+# 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository.
+
+2. Create a new branch.
+
+```bash
+git checkout -b feature/YourFeature
 ```
 
----
+3. Commit your changes.
 
-## 🧪 Testing
+```bash
+git commit -m "Add YourFeature"
+```
 
-Manual testing guide available at: `chrome_testing_guide.md` in the brain artifacts directory.
+4. Push your branch.
 
-### Testing Checklist
+```bash
+git push origin feature/YourFeature
+```
 
-✅ User registration with strong password  
-✅ User login/logout  
-✅ Cycle tracking (add/edit/delete)  
-✅ Mood journal entries  
-✅ Dashboard analytics  
-✅ Settings & preferences  
-✅ Authentication token expiration
+5. Open a Pull Request.
 
 ---
 
-## 🤝 Contributing
+# 📄 License
 
-We welcome contributions! Please follow these guidelines:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Follow existing code style and TypeScript types
-4. Test your changes thoroughly
-5. Commit with clear messages (`git commit -m 'Add some AmazingFeature'`)
-6. Push to your branch (`git push origin feature/AmazingFeature`)
-7. Open a Pull Request
+This project is licensed under the **MIT License**.
 
 ---
 
-## 📄 License
+# 💜 Acknowledgements
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+LunaFlow is built with the vision of making menstrual health tracking simple, accessible, and empowering.
 
----
-
-## 💖 Acknowledgments
-
-Built with love to support women's health awareness and wellness. Thank you to all contributors and supporters of this project.
+A heartfelt thank you to everyone who contributes to improving women's health through technology.
 
 ---
 
-<p align="center">Made with 💜 for women's wellness</p>
+<p align="center">
+Made with 🌙💜 for healthier, happier cycles.
+</p>
