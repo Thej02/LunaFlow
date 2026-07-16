@@ -71,8 +71,7 @@ const WellnessChat: React.FC = () => {
     {
       id: '1',
       content: `Hi ${user?.name || 'there'}! I'm your AI-powered LunaFlow wellness assistant.
-       I can help you with personalized period tracking, symptom analysis, mood insights, and health recommendations.
-        How can I support your wellness journey today?`,
+       I can help you with personalized period tracking, symptom analysis, mood insights, and health recommendations. How can I support your wellness journey today?`,
       sender: 'assistant',
       timestamp: new Date(),
       confidence: 1.0
@@ -151,9 +150,7 @@ const WellnessChat: React.FC = () => {
       // Fallback response
       const fallbackMessage: EnhancedMessage = {
         id: (Date.now() + 1).toString(),
-        content: "I'm having trouble processing that right now. 
-        Could you try rephrasing your question?
-         I'm here to help with your wellness journey!",
+        content: "I'm having trouble processing that right now. Could you try rephrasing your question? I'm here to help with your wellness journey!",
         sender: 'assistant',
         timestamp: new Date(),
         confidence: 0.5

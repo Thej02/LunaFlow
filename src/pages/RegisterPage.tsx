@@ -57,7 +57,7 @@ const RegisterPage = () => {
         {/* Header section */}
         <div className="text-center">
           <h1 className="text-3xl font-bold text-gray-900 dark:text-white">Create Account</h1>
-          <p className="mt-2 text-gray-600 dark:text-gray-300">Sign up for MyCycleCare</p>
+          <p className="mt-2 text-gray-600 dark:text-gray-300">Sign up for LunaFlow</p>
         </div>
         
         {/* Registration form */}

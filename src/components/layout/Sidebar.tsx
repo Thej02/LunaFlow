@@ -48,7 +48,7 @@ const Sidebar = () => {
       >
         {/* Sidebar header with app title */}
         <div className="flex items-center justify-center h-16 px-4 bg-purple-600 dark:bg-purple-800">
-          <h2 className="text-xl font-bold text-white">MyCycleCare</h2>
+          <h2 className="text-xl font-bold text-white">LunaFlow</h2>
         </div>
         
         {/* Scrollable navigation container */}

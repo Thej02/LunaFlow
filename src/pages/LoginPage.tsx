@@ -1,4 +1,4 @@
-/ Import necessary dependencies from React and other libraries
+//Import necessary dependencies from React and other libraries
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useUser } from '../context/UserContext';
@@ -51,7 +51,7 @@ const LoginPage = () => {
         {/* Header section */}
         <div className="text-center">
           <h1 className="text-3xl font-bold text-gray-900 dark:text-white">Welcome Back</h1>
-          <p className="mt-2 text-gray-600 dark:text-gray-300">Sign in to your MyCycleCare account</p>
+          <p className="mt-2 text-gray-600 dark:text-gray-300">Sign in to your LunaFlow account</p>
         </div>
         
         {/* Login form */}
