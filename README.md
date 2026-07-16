@@ -64,15 +64,11 @@ Whether you're monitoring symptoms, recording your mood, or predicting your next
 
 ----
 # 📸 Application Screenshots
-
-<p align="center">
-
-<img width="700" height="560" alt="flow1" src="https://github.com/user-attachments/assets/153b6a1a-e1d8-4d31-a322-22e1a5df7361" />
-<img width="700" height="560" alt="flow2" src="https://github.com/user-attachments/assets/7de75363-849d-42cb-91cb-2ca53d053bdd" />
-<img width="700" height="560" alt="flow3" src="https://github.com/user-attachments/assets/e7de94eb-a89e-4134-9f22-f53aeb901bc2" />
-<img width="700" height="560" alt="flow4" src="https://github.com/user-attachments/assets/078b42ca-f458-48cd-8519-b75afec68db0" />
-<img width="700" height="560" alt="flow5" src="https://github.com/user-attachments/assets/a85b9266-fe5f-4fc1-bbe0-4d526e040143" />
-</p>
+| | |
+|:-:|:-:|
+| <img src="https://github.com/user-attachments/assets/153b6a1a-e1d8-4d31-a322-22e1a5df7361" width="450"/> | <img src="https://github.com/user-attachments/assets/7de75363-849d-42cb-91cb-2ca53d053bdd" width="450"/> |
+| <img src="https://github.com/user-attachments/assets/e7de94eb-a89e-4134-9f22-f53aeb901bc2" width="450"/> | <img src="https://github.com/user-attachments/assets/078b42ca-f458-48cd-8519-b75afec68db0" width="450"/> |
+| <img src="https://github.com/user-attachments/assets/a85b9266-fe5f-4fc1-bbe0-4d526e040143" width="450"/> | |
 
 # Installation
 
