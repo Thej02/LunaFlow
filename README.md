@@ -76,47 +76,9 @@ Whether you're monitoring symptoms, recording your mood, or predicting your next
 ## Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/LunaFlow.git
+git clone https://github.com/Thej02/LunaFlow.git
 
 cd LunaFlow
-```
-
-## Install Dependencies
-
-### Frontend
-
-```bash
-npm install
-```
-
-### Backend
-
-```bash
-cd server
-npm install
-cd ..
-```
-
----
-
-# ⚙️ Environment Variables
-
-## Backend (`server/.env`)
-
-```env
-JWT_SECRET=your-super-secret-key
-
-MONGO_URI=mongodb://localhost:27017/lunaflow
-
-PORT=5000
-
-NODE_ENV=development
-```
-
-## Frontend (`.env`)
-
-```env
-VITE_OPENAI_API_KEY=your-api-key
 ```
 
 > ** Never commit your `.env` file to GitHub.**
