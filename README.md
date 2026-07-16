@@ -63,7 +63,7 @@ Whether you're monitoring symptoms, recording your mood, or predicting your next
 - Your health data remains protected and under your control.
 
 ----
-# 📸 Application Screenshots
+# Application Screenshots
 | | |
 |:-:|:-:|
 | <img src="https://github.com/user-attachments/assets/153b6a1a-e1d8-4d31-a322-22e1a5df7361" width="450"/> | <img src="https://github.com/user-attachments/assets/7de75363-849d-42cb-91cb-2ca53d053bdd" width="450"/> |
