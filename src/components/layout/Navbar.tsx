@@ -13,7 +13,7 @@ const Navbar = () => {
         <div className="flex items-center">
           <div className="relative text-sm">
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-purple-500 to-indigo-600 dark:from-purple-400 dark:to-indigo-400 font-bold text-lg">
-              MyCycleCare
+              LunaFlow
             </span>
           </div>
         </div>

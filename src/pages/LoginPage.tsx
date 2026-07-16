@@ -1,4 +1,4 @@
-// Import necessary dependencies from React and other libraries
+/ Import necessary dependencies from React and other libraries
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useUser } from '../context/UserContext';

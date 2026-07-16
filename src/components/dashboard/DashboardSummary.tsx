@@ -1,5 +1,6 @@
 // Import necessary dependencies
 import React from 'react';
+import DashboardCard from "./DashboardCard";
 import { Calendar, Heart, Droplet, Clock } from 'lucide-react';
 import { useUser } from '../../context/UserContext';
 import { getPredictionData } from '../../data/mockData';
@@ -39,24 +40,18 @@ const DashboardSummary = () => {
   return (
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
       {/* Next Period Card */}
-      <div className="bg-white dark:bg-gray-800 rounded-lg shadow-sm p-5 border border-gray-100 dark:border-gray-700">
-        <div className="flex items-center">
-          <div className="rounded-full p-3 bg-rose-100 dark:bg-rose-900 text-rose-600 dark:text-rose-300">
-            <Calendar size={20} className="animate-wiggle" />
-          </div>
-          <div className="ml-4">
-            <p className="text-sm font-medium text-gray-500 dark:text-gray-400">Next Period</p>
-            <p className="text-xl font-semibold">
-              {daysUntilPeriod <= 0 
-                ? 'Today' 
-                : `In ${daysUntilPeriod} days`}
-            </p>
-            <p className="text-sm text-gray-500 dark:text-gray-400">
-              {format(nextPeriodDate, 'MMM d, yyyy')}
-            </p>
-          </div>
-        </div>
-      </div>
+      <DashboardCard
+    title="Next Period"
+    value={
+        daysUntilPeriod <= 0
+            ? "Today"
+            : `${daysUntilPeriod} Days`
+    }
+    subtitle={format(nextPeriodDate, "MMM d, yyyy")}
+    icon={Calendar}
+    iconColor="text-rose-600"
+    bgColor="bg-rose-100"
+/>
       
       {/* Current Phase Card */}
       <div className="bg-white dark:bg-gray-800 rounded-lg shadow-sm p-5 border border-gray-100 dark:border-gray-700">

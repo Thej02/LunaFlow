@@ -20,7 +20,7 @@ const HomePage = () => {
         <div className="container mx-auto px-4 py-16 md:py-24">
           <div className="max-w-3xl mx-auto text-center">
             <h1 className="text-4xl md:text-6xl font-bold mb-6 animate-fade-in">
-              MyCycleCare
+              LunaFlow
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-purple-100">
               Your personal AI-powered period and wellness companion
