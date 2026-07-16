@@ -62,7 +62,24 @@ Whether you're monitoring symptoms, recording your mood, or predicting your next
 - Secure authentication with encrypted passwords.
 - Your health data remains protected and under your control.
 
----
+----
+# 📸 Application Screenshots
+
+<p align="center">
+
+<img src="<img width="1902" height="857" alt="flow1" src="https://github.com/user-attachments/assets/153b6a1a-e1d8-4d31-a322-22e1a5df7361" />
+" width="45%" />
+<img src="<img width="1917" height="863" alt="flow2" src="https://github.com/user-attachments/assets/7de75363-849d-42cb-91cb-2ca53d053bdd" />
+" width="45%" />
+
+<img src="<img width="1706" height="865" alt="flow3" src="https://github.com/user-attachments/assets/e7de94eb-a89e-4134-9f22-f53aeb901bc2" />
+" width="45%" />
+<img src="<img width="1906" height="856" alt="flow4" src="https://github.com/user-attachments/assets/078b42ca-f458-48cd-8519-b75afec68db0" />
+" width="45%" />
+
+<img src="<img width="1711" height="870" alt="flow5" src="https://github.com/user-attachments/assets/a85b9266-fe5f-4fc1-bbe0-4d526e040143" />
+" width="45%" />
+</p>
 
 # Installation
 
